@@ -1,4 +1,4 @@
-﻿package com.car.voicecmd;
+package com.car.voicecmd;
 
 import android.app.Activity;
 import android.content.ActivityNotFoundException;

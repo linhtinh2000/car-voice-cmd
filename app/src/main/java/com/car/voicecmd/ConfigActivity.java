@@ -1,4 +1,3 @@
-# 4/6: app/src/main/java/com/car/voicecmd/ConfigActivity.java
 @'
 package com.car.voicecmd;
 
