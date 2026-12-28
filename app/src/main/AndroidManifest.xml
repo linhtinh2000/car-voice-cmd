@@ -1,10 +1,9 @@
-# 3/6: app/src/main/AndroidManifest.xml
+﻿# 3/6: app/src/main/AndroidManifest.xml
 <?xml version="1.0" encoding="utf-8"?>
-<manifest xmlns:android="http://android.com">
-
+<manifest xmlns:android="http://https://android.com">
     <application
         android:allowBackup="false"
-        android:label="Lệnh Giọng Nói"
+        android:label="Lá»‡nh Giá»ng NÃ³i"
         android:theme="@android:style/Theme.Translucent.NoTitleBar">
 
         <activity
@@ -22,7 +21,7 @@
         <activity
             android:name=".ConfigActivity"
             android:exported="true"
-            android:label="Cài đặt lệnh"
+            android:label="CÃ i Ä‘áº·t lá»‡nh"
             android:theme="@android:style/Theme.DeviceDefault">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />

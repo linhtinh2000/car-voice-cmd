@@ -1,4 +1,4 @@
-package com.car.voicecmd;
+﻿package com.car.voicecmd;
 
 import android.app.Activity;
 import android.content.ActivityNotFoundException;
@@ -32,13 +32,13 @@ public class MainActivity extends Activity {
                 RecognizerIntent.LANGUAGE_MODEL_FREE_FORM);
         intent.putExtra(RecognizerIntent.EXTRA_LANGUAGE, "vi-VN");
         intent.putExtra(RecognizerIntent.EXTRA_PROMPT,
-                "Đọc lệnh (dẫn đường tới..., cảnh báo, radio, nhạc, cài đặt)");
+                "Äá»c lá»‡nh (dáº«n Ä‘Æ°á»ng tá»›i..., cáº£nh bÃ¡o, radio, nháº¡c, cÃ i Ä‘áº·t)");
         intent.putExtra(RecognizerIntent.EXTRA_MAX_RESULTS, 3);
 
         try {
             startActivityForResult(intent, REQ_VOICE);
         } catch (ActivityNotFoundException e) {
-            Toast.makeText(this, "Máy thiếu dịch vụ nhận giọng nói", Toast.LENGTH_LONG).show();
+            Toast.makeText(this, "MÃ¡y thiáº¿u dá»‹ch vá»¥ nháº­n giá»ng nÃ³i", Toast.LENGTH_LONG).show();
             finish();
         }
     }
@@ -104,7 +104,7 @@ public class MainActivity extends Activity {
             }
         }
 
-        Toast.makeText(this, "Không khớp lệnh: " + candidates.get(0), Toast.LENGTH_SHORT).show();
+        Toast.makeText(this, "KhÃ´ng khá»›p lá»‡nh: " + candidates.get(0), Toast.LENGTH_SHORT).show();
         finish();
     }
 
@@ -155,7 +155,7 @@ public class MainActivity extends Activity {
 
         Uri webDirUri = new Uri.Builder()
                 .scheme("https")
-                .authority("https://google.com")
+                .authority("www.google.com")
                 .path("/maps/dir/")
                 .appendQueryParameter("api", "1")
                 .appendQueryParameter("travelmode", "driving")
@@ -167,7 +167,7 @@ public class MainActivity extends Activity {
         try {
             startActivity(fallback);
         } catch (ActivityNotFoundException e) {
-            Toast.makeText(this, "Chưa cài Google Maps Go / Navigation for Maps Go", Toast.LENGTH_LONG).show();
+            Toast.makeText(this, "ChÆ°a cÃ i Google Maps Go / Navigation for Maps Go", Toast.LENGTH_LONG).show();
         }
         finish();
     }
@@ -180,7 +180,7 @@ public class MainActivity extends Activity {
             finish();
             return;
         }
-        Toast.makeText(this, "Chưa cài Google Maps Go / Navigation for Maps Go", Toast.LENGTH_LONG).show();
+        Toast.makeText(this, "ChÆ°a cÃ i Google Maps Go / Navigation for Maps Go", Toast.LENGTH_LONG).show();
         finish();
     }
 
@@ -202,19 +202,19 @@ public class MainActivity extends Activity {
             finish();
             return;
         }
-        Toast.makeText(this, "Chưa cài app Radio — mở 'Cài đặt lệnh' để chọn", Toast.LENGTH_SHORT).show();
+        Toast.makeText(this, "ChÆ°a cÃ i app Radio â€” má»Ÿ 'CÃ i Ä‘áº·t lá»‡nh' Ä‘á»ƒ chá»n", Toast.LENGTH_SHORT).show();
         finish();
     }
 
     private void openSlot(String key, String defaultPkg, SharedPreferences prefs) {
         String pkg = prefs.getString(key, defaultPkg);
         if (pkg.isEmpty()) {
-            Toast.makeText(this, "Chưa chọn app — mở 'Cài đặt lệnh' để gán", Toast.LENGTH_SHORT).show();
+            Toast.makeText(this, "ChÆ°a chá»n app â€” má»Ÿ 'CÃ i Ä‘áº·t lá»‡nh' Ä‘á»ƒ gÃ¡n", Toast.LENGTH_SHORT).show();
             finish();
             return;
         }
         if (!launchByPackage(pkg)) {
-            Toast.makeText(this, "Không mở được: " + pkg, Toast.LENGTH_SHORT).show();
+            Toast.makeText(this, "KhÃ´ng má»Ÿ Ä‘Æ°á»£c: " + pkg, Toast.LENGTH_SHORT).show();
         }
         finish();
     }
@@ -240,6 +240,6 @@ public class MainActivity extends Activity {
         String lower = input.toLowerCase(Locale.ROOT).trim();
         String noAccent = Normalizer.normalize(lower, Normalizer.Form.NFD)
                 .replaceAll("\\p{InCombiningDiacriticalMarks}+", "");
-        return noAccent.replace('đ', 'd');
+        return noAccent.replace('Ä‘', 'd');
     }
 }
