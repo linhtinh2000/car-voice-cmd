@@ -1,4 +1,3 @@
-@'
 package com.car.voicecmd;
 
 import android.app.Activity;
@@ -170,4 +169,3 @@ public class ConfigActivity extends Activity {
         return pkg + " (chưa cài)";
     }
 }
-'@ | Set-Content -Encoding UTF8 "$root/app/src/main/java/com/car/voicecmd/ConfigActivity.java"
