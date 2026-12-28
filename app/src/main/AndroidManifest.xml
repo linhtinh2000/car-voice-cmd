@@ -1,6 +1,6 @@
 ﻿# 3/6: app/src/main/AndroidManifest.xml
 <?xml version="1.0" encoding="utf-8"?>
-<manifest xmlns:android="http://https://android.com">
+<manifest xmlns:android="http://https://android.com/apk/res/android">
     <application
         android:allowBackup="false"
         android:label="Lá»‡nh Giá»ng NÃ³i"
