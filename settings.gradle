@@ -1,0 +1,19 @@
+# 1/6: settings.gradle
+@'
+pluginManagement {
+    repositories {
+        google()
+        mavenCentral()
+        gradlePluginPortal()
+    }
+}
+dependencyResolutionManagement {
+    repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
+    repositories {
+        google()
+        mavenCentral()
+    }
+}
+rootProject.name = "CarVoiceCmd"
+include(":app")
+'@ | Set-Content -Encoding UTF8 "$root/settings.gradle"
