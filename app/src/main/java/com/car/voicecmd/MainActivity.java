@@ -240,6 +240,6 @@ public class MainActivity extends Activity {
         String lower = input.toLowerCase(Locale.ROOT).trim();
         String noAccent = Normalizer.normalize(lower, Normalizer.Form.NFD)
                 .replaceAll("\\p{InCombiningDiacriticalMarks}+", "");
-        return noAccent.replace('Ä‘', 'd');
+             return noAccent.replace('\u0111', 'd');
     }
 }
