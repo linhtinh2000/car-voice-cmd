@@ -2,13 +2,14 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
     <application
         android:allowBackup="false"
-        android:label="Lá»‡nh Giá»ng NÃ³i"
+        android:label="CarVoice"
         android:theme="@android:style/Theme.Translucent.NoTitleBar">
 
         <activity
             android:name=".MainActivity"
             android:excludeFromRecents="true"
             android:exported="true"
+            android:label="CarVoice"
             android:launchMode="singleInstance"
             android:noHistory="true">
             <intent-filter>
@@ -20,13 +21,7 @@
         <activity
             android:name=".ConfigActivity"
             android:exported="true"
-            android:label="CÃ i Ä‘áº·t lá»‡nh"
-            android:theme="@android:style/Theme.DeviceDefault">
-            <intent-filter>
-                <action android:name="android.intent.action.MAIN" />
-                <category android:name="android.intent.category.LAUNCHER" />
-            </intent-filter>
-        </activity>
+            android:label="CarVoice"
+            android:theme="@android:style/Theme.DeviceDefault" />
     </application>
-
 </manifest>
